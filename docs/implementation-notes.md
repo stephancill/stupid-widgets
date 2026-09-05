@@ -1,5 +1,23 @@
 # Implementation Notes
 
+## 2026-09-05 — Prepared new App Store release 1.0.1 (build 14)
+
+- Created a new App Store version `1.0.1` (PREPARE_FOR_SUBMISSION) and attached the
+  latest uploaded build **14** (`628a5fd8`, marketing `1.0.0`, VALID) — the live `1.0`
+  version (READY_FOR_SALE) couldn't be reused, and `1.0.0` string collides with the live
+  `1.0`.
+- Populated the en-GB localization: description + keywords (from `docs/app-store-copy.md`),
+  promotional text, What's New; set copyright © 2026 Stupid Tech. Review detail (contact +
+  notes) carried over.
+- **Screenshots all COMPLETE:** `APP_IPHONE_67`×7, `APP_IPHONE_61`×4 (the 6.3″/17 Pro slot
+  now has library, detail, preview, **editor** — the missing shots added now that the
+  new version is in an editable state), `APP_IPAD_PRO_3GEN_129`×2.
+- This resolves the earlier 6.3″ gap: the live 1.0 version was locked
+  (screenshot create → 409 INVALID_STATE while READY_FOR_SALE), but the new 1.0.1 version
+  accepts them. Staged assets in `.release/screenshots/6.3-not-ready/`.
+
+---
+
 ## 2026-09-05 — App live (Ready for Sale); 6.3″ screenshots gap
 
 - Version 1.0 (build 13) is **READY_FOR_SALE** at $0.99. The App Review Guideline 2.1
