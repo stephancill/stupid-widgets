@@ -1,5 +1,23 @@
 # Implementation Notes
 
+## 2026-09-05 — App live (Ready for Sale); 6.3″ screenshots gap
+
+- Version 1.0 (build 13) is **READY_FOR_SALE** at $0.99. The App Review Guideline 2.1
+  reply (screen recording + 7-point notes) was accepted.
+- Screenshot parity gap: the **6.3″ (iPhone 17 Pro)** display slot on the live listing
+  has only 2 screenshots (`library`, `detail`) while the 6.9″ slot has 7.
+- Both the screenshot **API** (`POST /appScreenshots` → `409 ENTITY_ERROR.…INVALID_STATE`)
+  and the ASC **Media Manager** add-tiles are locked while the version is
+  `READY_FOR_SALE`. New screenshots must be applied on a future version/update.
+- Prepared the full 6.3″ set at native 1206×2622 in
+  `.release/screenshots/6.3-not-ready/` (library, detail, preview, editor), ordered to
+  mirror the 6.9″ set. `docs/app-store-listing.md` updated.
+- ASC's API `screenshotDisplayType` enum has **no `APP_IPHONE_63`**; the 17 Pro (6.3″)
+  images live under `APP_IPHONE_61` in the API but surface under ASC's "6.3″ Display"
+  slot in the Media Manager.
+
+---
+
 ## 2026-09-03 — Release 1.0.0 (14) to public TestFlight
 
 - Bumped `CFBundleVersion` 13 → 14 in both `Info.plist` and `WidgetExtension-Info.plist` (marketing

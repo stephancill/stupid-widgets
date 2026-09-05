@@ -26,6 +26,8 @@ Native-resolution captures (ready for App Store Connect — no resizing needed):
 | `iphone-16plus-detail.png` | iPhone 16 Plus | 1290 × 2796 | iPhone 6.7″ |
 | `iphone-17pro-library.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ |
 | `iphone-17pro-detail.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ |
+| `iphone-17pro-preview.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ (prepped) |
+| `iphone-17pro-editor.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ (prepped) |
 | `ipad-library.png` | iPad Pro 13″ | 2064 × 2752 | iPad |
 | `ipad-detail.png` | iPad Pro 13″ | 2064 × 2752 | iPad |
 

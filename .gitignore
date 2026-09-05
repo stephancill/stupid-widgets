@@ -4,6 +4,9 @@ BetterScriptable/
 node_modules/
 .DS_Store
 
+# Release / App Store artifacts (screenshots, recordings, archives, manifests)
+/.release/
+
 # Mac Catalyst app (xcodegen-generated workspace/user data)
 /mac-app/StupidWidgetsMac.xcodeproj/project.xcworkspace/
 /mac-app/StupidWidgetsMac.xcodeproj/xcuserdata/
