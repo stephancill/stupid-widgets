@@ -1,5 +1,32 @@
 # Implementation Notes
 
+## 2026-09-05 — Screenshot rework on 1.0.1
+
+- User requested screenshot fixes on the 1.0.1 release (after it had been submitted):
+  put the **Home Screen widget shot first**, drop the "preview / Rendered with same
+  engine" shot, and remove duplicates; re-export captions with the current script.
+- The version was `READY_FOR_REVIEW`, which locked screenshot edits (API delete/create →
+  `409 STATE_ERROR`; reviewSubmission DELETE → `403`; PATCH-cancel → `409
+  "not in cancellable state"`). User cancelled the submission in the ASC UI → version
+  back to `PREPARE_FOR_SUBMISSION`.
+- Deleted all 13 screenshots, re-exported via `scripts/ratioize.py` (fixed captions to
+  stupid-widgets copy), and re-uploaded in corrected order:
+  - `APP_IPHONE_67`: homescreen, library, detail, editor (4)
+  - `APP_IPHONE_61` (17 Pro / 6.3″): library, detail, editor (3)
+  - `APP_IPAD_PRO_3GEN_129`: library, detail (2) — the 2064×2752 iPad PNGs processed
+    fine to COMPLETE this time.
+- All shots `COMPLETE`; no `preview`/duplicates. Captions: homescreen / library /
+  detail / editor. `docs/app-store-listing.md` updated.
+
+## 2026-09-05 — Changelog + What's New for 1.0.1
+
+- Added `CHANGELOG.md` derived from git commit semantics since the on-sale 1.0 release
+  (`5a54a20..HEAD`): the user-facing work is settings/Coding Assistance (Provider screen,
+  assistant/instructions editor), assistant polish (in-memory chat history, message
+  rewind), and the tooling (stupid-widget-creator skill, counter example).
+- Aligned App Store **What's New** on the prepared `1.0.1` localization with the real
+  changelog (was a generic "refreshed listing" placeholder).
+
 ## 2026-09-05 — Prepared new App Store release 1.0.1 (build 14)
 
 - Created a new App Store version `1.0.1` (PREPARE_FOR_SUBMISSION) and attached the

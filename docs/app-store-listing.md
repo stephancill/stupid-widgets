@@ -18,18 +18,18 @@ Native-resolution captures (ready for App Store Connect — no resizing needed):
 
 | File | Device | Size (px) | App Store slot |
 |---|---|---|---|
+| `iphone-17promax-homescreen.png` | iPhone 17 Pro Max | 1320 × 2868 | iPhone 6.9″ (1st) |
 | `iphone-17promax-library.png` | iPhone 17 Pro Max | 1320 × 2868 | iPhone 6.9″ |
 | `iphone-17promax-detail.png` | iPhone 17 Pro Max | 1320 × 2868 | iPhone 6.9″ |
-| `iphone-17promax-preview.png` | iPhone 17 Pro Max | 1320 × 2868 | iPhone 6.9″ |
 | `iphone-17promax-editor.png` | iPhone 17 Pro Max | 1320 × 2868 | iPhone 6.9″ |
-| `iphone-16plus-library.png` | iPhone 16 Plus | 1290 × 2796 | iPhone 6.7″ |
-| `iphone-16plus-detail.png` | iPhone 16 Plus | 1290 × 2796 | iPhone 6.7″ |
 | `iphone-17pro-library.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ |
 | `iphone-17pro-detail.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ |
-| `iphone-17pro-preview.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ (prepped) |
-| `iphone-17pro-editor.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ (prepped) |
-| `ipad-library.png` | iPad Pro 13″ | 2064 × 2752 | iPad |
-| `ipad-detail.png` | iPad Pro 13″ | 2064 × 2752 | iPad |
+| `iphone-17pro-editor.png` | iPhone 17 Pro | 1206 × 2622 | iPhone 6.3″ |
+| `ipad-library.png` | iPad Pro | 2064 × 2752 | iPad |
+| `ipad-detail.png` | iPad Pro | 2064 × 2752 | iPad |
+
+Captioned exports live in `.release/screenshots/ratio/`. The `preview`/`16 plus` shots
+were removed; `homescreen` is first on the 6.9″ set.
 
 ### Suggested screenshot ordering (5–7 iPhone, 2–3 iPad)
 
