@@ -41,4 +41,5 @@ iOS app first, using xtool/SwiftUI with a JavaScriptCore bridge.
    `stupid-widgets/Info.plist` and `stupid-widgets/WidgetExtension-Info.plist` to the same value.
 6. After making app-affecting changes, always build, run the simulator tests, and deploy to the
    iPhone via: `stupid-app run --usb --sudo /usr/bin/sudo --udid 00008130-001C4CA030A1401C`.
-7. Domain: widgets are `.widget` files; the only bundled resource is `Resources/scriptable-api.json`.
+7. In a cloud session or on any Linux machine without a Mac, set up the toolchain, SDKs and simulator first by following [stupid-app's "Claude Code cloud sessions and CI" instructions](https://github.com/stephancill/stupid-app-cli#claude-code-cloud-sessions-and-ci), then check changes on the simulator with `stupidsim` (`stupidsim ui-tree booted`, `tap --verify`, `screenshot`).
+8. Domain: widgets are `.widget` files; the only bundled resource is `Resources/scriptable-api.json`.
